@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ระบบ POS ร้านคอมพิวเตอร์</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>CompStation POS</h1>
+  <span class="who" id="who">สาขาศูนย์กลาง · แคชเชียร์: สมชาย</span>
+  <nav role="tablist">
+    <button role="tab" data-v="sell" aria-selected="true">ขายสินค้า</button>
+    <button role="tab" data-v="hist" aria-selected="false">ประวัติการขาย</button>
+    <button role="tab" data-v="stock" aria-selected="false">สต็อก</button>
+  </nav>
+</header>
+<main id="app"></main>
+<dialog id="dlg"></dialog>
+<div class="toast" id="toast" role="status"></div>
+<script src="app.js"></script>
+</body>
+</html>
